@@ -8,85 +8,71 @@
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const mobile = matchMedia('(max-width: 880px)');
   const hero = $('#top');
-  const sidebar = $('#sidebar');
-  const menu = $('#menuButton');
-  const backdrop = $('.menu-backdrop');
+  const header = $('#portfolioHeader');
+  const menu = $('#sectionMenuButton');
+  const directory = $('.profile-directory', header);
+  const compactNav = matchMedia('(max-width: 72rem)');
   const progress = $('#readingProgress');
-  const nav = $('.nav');
-  const navLinks = $$('.nav a');
-  const track = $('.nav-track');
+  const navLinks = [$('.portfolio-brand', header), ...$$('.section-nav a', header)];
   const sections = navLinks.map(link => $(link.hash)).filter(Boolean);
-  let menuOpen = false;
-  let restoreOverflow = '';
   let scrollFrame = 0;
-  let active = navLinks[0];
+  let active = null;
   let sectionTops = [];
-  const setSidebarAccess = () => {
-    const unavailable = mobile.matches ? !menuOpen : !body.classList.contains('reading');
-    sidebar.inert = unavailable;
-    sidebar.setAttribute('aria-hidden', String(unavailable));
-  };
-  function setMenu(open, focusReturn = true) {
-    menuOpen = open;
-    body.classList.toggle('menu-open', open);
+
+  function setMenu(open) {
+    header.toggleAttribute('data-menu-open', open);
     menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-    if (open) { restoreOverflow = body.style.overflow; body.style.overflow = 'hidden'; }
-    else body.style.overflow = restoreOverflow;
-    setSidebarAccess();
-    if (open) (active || navLinks[0]).focus({preventScroll: true});
-    else if (focusReturn) menu.focus({preventScroll: true});
+    if (!open) directory.open = false;
   }
-  menu.addEventListener('click', () => setMenu(!menuOpen));
-  backdrop.addEventListener('click', () => setMenu(false));
-  document.addEventListener('keydown', event => {
-    if (!menuOpen) return;
-    if (event.key === 'Escape') { setMenu(false); return; }
-    if (event.key === 'Tab') {
-      const items = [menu, ...$$('a,button', sidebar)];
-      const first = items[0], last = items.at(-1);
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+
+  header.setAttribute('data-interactive', '');
+  menu.addEventListener('click', () => setMenu(!header.hasAttribute('data-menu-open')));
+  compactNav.addEventListener('change', () => setMenu(false));
+  document.addEventListener('pointerdown', event => {
+    if (!header.contains(event.target)) setMenu(false);
+    else if (!directory.contains(event.target)) directory.open = false;
+  });
+  header.addEventListener('focusout', event => {
+    if (!event.relatedTarget || !header.contains(event.relatedTarget)) setMenu(false);
+    else if (!directory.contains(event.relatedTarget)) directory.open = false;
+  });
+  header.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    if (directory.open) {
+      directory.open = false;
+      directory.querySelector('summary').focus();
+    } else if (header.hasAttribute('data-menu-open')) {
+      setMenu(false);
+      menu.focus();
     }
   });
-  mobile.addEventListener('change', () => { if (menuOpen) setMenu(false, false); setSidebarAccess(); measure(); });
-  navLinks.forEach((link, i) => link.dataset.index = String(i).padStart(2, '0'));
-  function highlight(link) {
-    if (!link) return;
-    track.style.height = link.offsetHeight + 'px';
-    track.style.transform = `translateY(${link.offsetTop}px)`;
-    track.classList.add('visible');
-  }
+
   function setActive(link) {
+    if (active === link) return;
+    if (active) active.removeAttribute('aria-current');
+    if (link) link.setAttribute('aria-current', 'location');
     active = link;
-    navLinks.forEach(item => {
-      const selected = item === link;
-      item.classList.toggle('active', selected);
-      if (selected) item.setAttribute('aria-current', 'location'); else item.removeAttribute('aria-current');
-    });
-    highlight(link);
   }
-  navLinks.forEach(link => {
-    link.addEventListener('pointerenter', () => highlight(link));
-    link.addEventListener('focus', () => highlight(link));
-  });
-  nav.addEventListener('pointerleave', () => highlight(active));
-  nav.addEventListener('focusout', () => highlight(active));
+
   $$('a[href^="#"]').forEach(link => link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const target = $(link.hash);
     if (!target) return;
     event.preventDefault();
-    if (menuOpen) setMenu(false, false);
+    const fromOpenMenu = header.hasAttribute('data-menu-open');
+    setMenu(false);
     history.pushState(null, '', link.hash);
     target.scrollIntoView({behavior: reduced.matches ? 'instant' : 'smooth', block: 'start'});
-    if (event.detail === 0) {
+    if (event.detail === 0 || fromOpenMenu) {
       target.setAttribute('tabindex', '-1');
       target.focus({preventScroll:true});
       target.addEventListener('blur', () => target.removeAttribute('tabindex'), {once:true});
     }
   }));
   function measure() {
-    sectionTops = sections.map(section => ({section, top: section.getBoundingClientRect().top + scrollY}));
+    sectionTops = sections
+      .map(section => ({section, top: section.getBoundingClientRect().top + scrollY}))
+      .sort((first, second) => first.top - second.top);
     updateScroll();
   }
   function updateScroll() {
@@ -95,11 +81,11 @@
     const max = document.documentElement.scrollHeight - innerHeight;
     if (progress) progress.style.width = (max > 0 ? Math.min(y / max * 100, 100) : 0) + '%';
     body.classList.toggle('reading', y > hero.offsetHeight - innerHeight * .35);
-    setSidebarAccess();
+    const readingLine = y + header.offsetHeight + Math.min(120, innerHeight * .16);
     let current = sections[0];
-    for (const item of sectionTops) if (item.top <= y + innerHeight * .32) current = item.section;
-    const link = navLinks.find(item => item.hash === '#' + current.id);
-    if (link !== active) setActive(link);
+    for (const item of sectionTops) if (item.top <= readingLine) current = item.section;
+    if (y > 0 && y >= max - 1) current = sections.at(-1);
+    setActive(navLinks.find(item => item.hash === '#' + current.id));
     if (!reduced.matches && !mobile.matches && y < hero.offsetHeight) {
       $('.intro-copy').style.transform = `translateY(${-y * .085}px)`;
       $('.intro-copy').style.opacity = String(Math.max(.1, 1 - y / hero.offsetHeight * .9));
@@ -144,7 +130,7 @@
     measure();
   }));
   $('#year').textContent = new Date().getFullYear();
-  setActive(active); measure();
+  measure();
   // Keep the native cursor, adding only an unobtrusive, inert follower.
   const orb = document.createElement('div'); orb.className = 'cursor-orb'; orb.setAttribute('aria-hidden','true'); body.append(orb);
   let x=-100,y=-100,tx=-100,ty=-100,frame=0;
