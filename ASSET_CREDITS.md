@@ -62,3 +62,7 @@ The following figures are from the author's public repositories. The CASR-Net we
 The existing casr-scribbles.png and casr-predictions.png also have resized .webp and -thumb.webp versions for these galleries; the existing original files are retained.
 
 CASR-Net figures include method illustrations and historical qualitative predictions from different recorded experiment contexts. They are not presented as a matched multi-model benchmark. EViCT figures come from the corrected Notebook-09 MedSeg external-target analysis; descriptive post-evaluation selections are identified in the gallery. Reporting validation charts remain separate from segmentation examples.
+
+## Institution marks
+
+The profile owner supplied the IMSciences, University of Peshawar, Government College Peshawar, and Government College of Management Sciences Peshawar City images. The website uses transparent PNGs for the timeline and appointment. The two crests supplied with alpha transparency retain their original artwork. The IMSciences wordmark and GCMS crest use transparent cutouts of the supplied references.

@@ -1,10 +1,17 @@
 # Content sources and interpretation
 
-Updated 30 October 2026. This file is for maintenance; it does not load external content into the website.
+Updated 20 November 2026. This file records the sources used to maintain the profile.
 
 ## Profile
 
-The user explicitly supplied the MS gold medal / first of 60, BS third of 120, and personal interests. Other education details and professional experience were retained from the existing portfolio. Counts are scoped to the projects actually featured here: seven research projects, three published works, and four linked public code repositories.
+The user explicitly supplied the MS gold medal / first of 60, BS third of 120, and personal interests. The profile owner supplied the current institution logos and the dates for higher secondary education (2009–2011), BS (2011–2016), MS (2017–2020), and the lecturer appointment (2018–present). The bibliography contains two published journal articles, two published conference papers, and four journal manuscripts.
+
+## Current bibliography (20 November 2026)
+
+- The published PPTM-IoV article lists Abdul Malik as first author. The authors identify the implementation in their code availability statement. [Article](https://doi.org/10.1038/s41598-026-59399-6) · [Code](https://github.com/qariabdulmalikkhan/PPTM-IoV)
+- The author confirmed XDR-Net is in minor revision. Its repository contains the public implementation. [Code](https://github.com/itsCodeBakery/XDR-NET)
+- ExViT-DR is a separate manuscript in minor revision. The registered Zenodo record is a software deposit. [Code](https://doi.org/10.5281/zenodo.20836223) · [DataCite metadata](https://api.datacite.org/dois/10.5281/zenodo.20836223)
+- The CASR-Net journal manuscript title and byline follow the author's November manuscript. EviCT uses its working title and the existing portfolio's project-team credits. Both are displayed as in preparation. Their Paper links open the existing public research summaries. [CASR-Net code](https://github.com/itsCodeBakery/scribble-uncertainty-lung-segmentation) · [EviCT code](https://github.com/itsCodeBakery/EviCT)
 
 ## Publication dates
 
