@@ -6,7 +6,7 @@ A complete static website for GitHub Pages. No installation, build step, API key
 
 1. Extract this ZIP.
 2. Open your `itscodebakery.github.io` repository.
-3. Upload `index.html`, the full `assets` folder, the full `projects` folder, and `.nojekyll` into the repository root. Replace the corresponding existing files. Keep the folder structure intact.
+3. Upload `index.html`, the full `assets` folder, `academic-cv.html`, the `projects` and `evict-studio` folders, and `.nojekyll` into the repository root. Replace the corresponding existing files. Keep the folder structure intact.
 4. Commit the extracted files. Do not upload the ZIP itself, and do not place everything inside an extra enclosing folder.
 5. If needed, select **Settings → Pages → Deploy from a branch → main → /(root)**.
 6. After deployment completes, open your site and refresh it.
@@ -15,29 +15,24 @@ The `projects` folder is required: each selected publication now links to its ow
 
 Official GitHub Pages instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## Included updates
+## Academic profile
 
-- Your full name is now a separate, high-contrast foreground heading, above the avatar layer. The avatar's position and eye tracking are retained.
-- A professional About section includes your research question and your love of anime, travelling, and food.
-- News contains only three published works, with full proceedings/publication dates.
-- MS education states Gold Medal, first position in a cohort of 60. BS states third position in a cohort of 120.
-- Statistics count the six featured projects, three published works, three public code repositories, and one MS Gold Medal.
-- All six research entries open dedicated pages with research summaries, approaches, results, figures, and available paper/code links.
-- Figures open in a keyboard-accessible native dialog. Escape or Close dismisses it. Without JavaScript, the links open the original images.
-- Publication filtering, animated navigation, section transitions, progress indicators, and reduced-motion support are included.
+- The Education and appointments timeline uses the four supplied institution marks and the profile owner's degree and appointment dates.
+- Recent Highlights features PlantCLR, PPTM-IoV, and Beyond Labels. Each title jumps to its citation. Open publication leads directly to the publisher through its DOI.
+- Journals lists published articles and manuscripts, with Paper and Code links for each. Manuscript Paper links lead to public research summaries. Conferences lists the two published proceedings papers.
+- Below the animated landing page, the horizontal header links to each section. Its Profiles menu contains the academic and contact links, and the CV button downloads the PDF. On narrow screens the section links are available from Menu.
 
 ## Edit the content
 
-- `index.html`: landing page, About, news, education, publications, and experience.
-- `projects/*.html`: each project's text, results, sources, and figures.
-- `assets/css/research.css`: foreground name and updated profile content.
-- `assets/css/project.css`: project page design and responsive layouts.
-- `assets/js/project.js`: figure viewer and project navigation.
-- `assets/css/landing.css`, `assets/js/avatar.js`, and `assets/js/avatar-renderer.js`: accepted landing composition and eye tracking.
-- `assets/images/`: all locally bundled images.
-- `SOURCES.md` and `ASSET_CREDITS.md`: provenance and metric context.
+- `index.html` contains the timeline, highlight cards, citations, and other profile sections.
+- `assets/css/publication-list.css` controls the timeline, highlights, and publication layout.
+- `assets/css/profile-header.css` styles the horizontal navigation and the profile introduction.
+- `assets/images/institutions/` contains the institution marks with transparent backgrounds.
+- `projects/*.html` contains the detailed summaries, figures, and links for individual research projects.
+- `academic-cv.html` and `assets/Syed_Shayan_Ali_Shah_Academic_CV.pdf` provide the web and downloadable CVs.
+- `SOURCES.md` and `ASSET_CREDITS.md` record content and visual sources.
 
-All paths are relative, including navigation from project pages, so the website also supports a GitHub Pages project subdirectory.
+All website assets use relative paths, so the site can run locally or on GitHub Pages.
 
 ## Local preview
 
@@ -45,10 +40,10 @@ Open `index.html` directly, or run `python -m http.server 8000` in the extracted
 
 ## Evaluation notes
 
-Results retain their dataset, split, and publication/manuscript context. Project summaries paraphrase source materials; they are not verbatim publisher abstracts. Manuscripts are excluded from News. There are no invented citation counts or publication links. The Beyond Labels metrics follow a coauthor announcement, and the Secure WSN outcome is qualitative because the numerical results were not available in the supplied presentation.
+Results retain their dataset, split, and publication/manuscript context. Project summaries paraphrase source materials; they are not verbatim publisher abstracts. Only published papers appear in Recent Highlights. There are no invented citation counts or publication links. The Beyond Labels metrics follow a coauthor announcement, and the Secure WSN outcome is qualitative because the numerical results were not available in the supplied presentation.
 
 ## Validation
 
-Static asset/anchor checks, CSS/JavaScript parsing, publication filters, mobile menu behavior, reduced-motion modes, and figure-viewer behavior are checked in a DOM test environment. Avatar placement rules and the original eye-renderer files are preserved. Full live-browser visual and responsive screenshot verification was unavailable because the preview environment blocks local pages.
+The academic profile update was checked in a desktop browser and a phone-width layout. All internal file and fragment links were checked, along with highlight destinations, manuscript status labels, navigation, and CV download controls.
 
 No analytics, tracking, remote rendering dependencies, or contact-form backend are included.

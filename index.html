@@ -14,9 +14,10 @@
   <link rel="stylesheet" href="assets/css/motion.css">
   <link rel="stylesheet" href="assets/css/landing.css">
   <link rel="stylesheet" href="assets/css/research.css">
-  <link rel="stylesheet" href="assets/css/phd-focus.css">
+  <link rel="stylesheet" href="assets/css/phd-focus.css?v=20261201">
   <link rel="stylesheet" href="assets/css/hero-network.css">
-  <link rel="stylesheet" href="assets/css/publication-list.css?v=20261030">
+  <link rel="stylesheet" href="assets/css/publication-list.css?v=20261201">
+  <link rel="stylesheet" href="assets/css/profile-header.css?v=20261201">
   <link rel="icon" href="assets/images/portrait.png">
   <link rel="preload" as="image" href="assets/images/shayan-avatar.png">
 </head>
@@ -78,28 +79,58 @@
     </div>
     <div class="hero-bottom"><span class="hero-index">SYED SHAYAN ALI SHAH</span><a class="scroll-cue" href="#about">Scroll to discover <span aria-hidden="true">↓</span></a><span class="hero-discipline">COMPUTER VISION &amp; TRUSTWORTHY AI</span></div>
   </section>
-  <div class="mobile-bar"><strong>Syed Shayan Ali Shah</strong><button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><span class="menu-lines" aria-hidden="true"></span></button></div>
-  <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
-    <div class="sidebar-profile"><img class="sidebar-portrait" width="132" height="132" src="assets/images/portrait.png" alt="Portrait of Syed Shayan Ali Shah"><h2 class="sidebar-name">Syed Shayan<br>Ali Shah</h2><p class="sidebar-role">Lecturer &amp; AI Researcher</p></div>
-    <nav class="nav"><span class="nav-track" aria-hidden="true"></span><a href="#top">Top</a><a href="#about">About</a><a href="#phd-research">PhD Research</a><a href="#news">News</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-    <div class="sidebar-links">
-      <div class="icon-links" aria-label="Contact and academic profiles">
-        <a class="icon-link" href="mailto:shayanalimscs@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a>
-        <a class="icon-link" href="https://scholar.google.com/citations?hl=en&amp;user=QaPiey0AAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4l9.5 5L12 14 2.5 9Zm3 2.3V16c3.8 3.1 9.2 3.1 13 0v-4.7M21.5 9v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="icon-link orcid" href="https://orcid.org/0009-0007-5335-5285" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-size="9" font-family="Arial,sans-serif" font-weight="700" fill="#17201f">iD</text></svg></a>
-        <a class="icon-link linkedin" href="https://www.linkedin.com/in/itsshayanprofile/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 8.2H3.1V19h3.3V8.2ZM4.75 3A1.9 1.9 0 1 0 4.75 6.8 1.9 1.9 0 0 0 4.75 3ZM21 12.8c0-3.25-1.73-4.76-4.04-4.76-1.86 0-2.7 1.03-3.17 1.75V8.2h-3.3V19h3.3v-5.35c0-1.41.27-2.79 2.03-2.79 1.73 0 1.75 1.62 1.75 2.88V19H21v-6.2Z" fill="currentColor"/></svg></a>
-        <a class="icon-link" href="https://github.com/itsCodeBakery" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.82c-2.68.58-3.24-1.14-3.24-1.14-.44-1.12-1.07-1.42-1.07-1.42-.88-.6.07-.59.07-.59.97.07 1.48 1 1.48 1 .86 1.48 2.26 1.05 2.81.8.09-.63.34-1.05.62-1.29-2.14-.24-4.39-1.07-4.39-4.7 0-1.04.37-1.89.99-2.56-.1-.24-.43-1.21.09-2.52 0 0 .81-.26 2.61.98A9.1 9.1 0 0 1 12 6.96c.81 0 1.62.11 2.38.32 1.8-1.24 2.61-.98 2.61-.98.52 1.31.19 2.28.09 2.52.62.67.99 1.52.99 2.56 0 3.64-2.26 4.45-4.4 4.69.35.3.65.88.65 1.78v2.69c0 .26.18.56.66.46A9.5 9.5 0 0 0 12 2.5Z" fill="currentColor"/></svg></a>
+  <div class="portfolio-page">
+    <header class="portfolio-header" id="portfolioHeader">
+      <div class="portfolio-header-inner">
+        <a class="portfolio-brand" href="#top" aria-label="Syed Shayan Ali Shah, back to the landing page">
+          <strong>Syed Shayan Ali Shah</strong>
+          <span>Lecturer in Computer Science</span>
+        </a>
+        <button type="button" class="section-menu-button" id="sectionMenuButton" aria-expanded="false" aria-controls="portfolioControls"><span class="menu-glyph" aria-hidden="true"></span>Menu</button>
+        <div class="portfolio-controls" id="portfolioControls">
+          <nav class="section-nav" aria-label="Portfolio sections">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#news">Highlights</a>
+            <a href="#publications">Publications</a>
+            <a href="#phd-research">PhD research</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <details class="profile-directory">
+            <summary>Profiles</summary>
+            <div class="profile-directory-popover">
+              <div class="profile-icons" role="group" aria-label="Contact and academic profiles">
+                    <a class="icon-link" href="mailto:shayanalimscs@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a>
+                    <a class="icon-link" href="https://scholar.google.com/citations?hl=en&amp;user=QaPiey0AAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4l9.5 5L12 14 2.5 9Zm3 2.3V16c3.8 3.1 9.2 3.1 13 0v-4.7M21.5 9v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a class="icon-link orcid" href="https://orcid.org/0009-0007-5335-5285" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-size="9" font-family="Arial,sans-serif" font-weight="700" fill="#17201f">iD</text></svg></a>
+                    <a class="icon-link linkedin" href="https://www.linkedin.com/in/itsshayanprofile/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 8.2H3.1V19h3.3V8.2ZM4.75 3A1.9 1.9 0 1 0 4.75 6.8 1.9 1.9 0 0 0 4.75 3ZM21 12.8c0-3.25-1.73-4.76-4.04-4.76-1.86 0-2.7 1.03-3.17 1.75V8.2h-3.3V19h3.3v-5.35c0-1.41.27-2.79 2.03-2.79 1.73 0 1.75 1.62 1.75 2.88V19H21v-6.2Z" fill="currentColor"/></svg></a>
+                    <a class="icon-link" href="https://github.com/itsCodeBakery" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.82c-2.68.58-3.24-1.14-3.24-1.14-.44-1.12-1.07-1.42-1.07-1.42-.88-.6.07-.59.07-.59.97.07 1.48 1 1.48 1 .86 1.48 2.26 1.05 2.81.8.09-.63.34-1.05.62-1.29-2.14-.24-4.39-1.07-4.39-4.7 0-1.04.37-1.89.99-2.56-.1-.24-.43-1.21.09-2.52 0 0 .81-.26 2.61.98A9.1 9.1 0 0 1 12 6.96c.81 0 1.62.11 2.38.32 1.8-1.24 2.61-.98 2.61-.98.52 1.31.19 2.28.09 2.52.62.67.99 1.52.99 2.56 0 3.64-2.26 4.45-4.4 4.69.35.3.65.88.65 1.78v2.69c0 .26.18.56.66.46A9.5 9.5 0 0 0 12 2.5Z" fill="currentColor"/></svg></a>
+              </div>
+              <a class="web-cv" href="academic-cv.html">View academic CV</a>
+            </div>
+          </details>
+        </div>
+        <a class="header-cv" href="assets/Syed_Shayan_Ali_Shah_Academic_CV.pdf" download aria-label="Download academic CV (PDF)">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>
+          <span class="cv-label"><span class="cv-verb">Download </span>CV</span>
+        </a>
       </div>
-      <a class="sidebar-cv" href="academic-cv.html">View academic CV ↗</a><p class="sidebar-note">Peshawar, Pakistan</p>
-    </div>
-  </aside>
-  <button class="menu-backdrop" aria-label="Close navigation" tabindex="-1"></button>
-  <div class="page">
+    </header>
     <main class="content">
-      <section id="about"><div class="section-kicker">01 / THE RESEARCHER</div><h2>About</h2>
-<p class="lead">I am Syed Shayan Ali Shah, a Lecturer in Computer Science at Government College of Management Sciences, Peshawar. I investigate data-efficient and trustworthy deep learning, with a focus on visual representation learning, medical image analysis, and intelligent networked systems.</p>
-<p>Across retinal imaging, chest CT segmentation, plant disease recognition, and network security, my research asks how learning systems can produce reliable, interpretable predictions when annotations are limited or data distributions change. My work combines self-supervised representation learning, weak supervision, and experimental evaluation of generalization and robustness.</p>
-<p>I received my MS in Computer Science from the Institute of Management Sciences, Peshawar, graduating with a Gold Medal and a CGPA of 3.90/4.00.</p>
+      <section id="about" aria-labelledby="aboutTitle">
+        <div class="about-intro">
+          <div class="about-copy">
+            <h2 id="aboutTitle">About</h2>
+            <p class="lead">I am Syed Shayan Ali Shah, a Lecturer in Computer Science at Government College of Management Sciences, Peshawar. I investigate data-efficient and trustworthy deep learning, with a focus on visual representation learning, medical image analysis, and intelligent networked systems.</p>
+            <p>Across retinal imaging, chest CT segmentation, plant disease recognition, and network security, my research asks how learning systems can produce reliable, interpretable predictions when annotations are limited or data distributions change. My work combines self-supervised representation learning, weak supervision, and experimental evaluation of generalization and robustness.</p>
+            <p>I received my MS in Computer Science from the Institute of Management Sciences, Peshawar, graduating with a Gold Medal and a CGPA of 3.90/4.00.</p>
+          </div>
+          <figure class="about-portrait">
+            <img src="assets/images/portrait.png" alt="Portrait of Syed Shayan Ali Shah" width="1086" height="1448" loading="lazy">
+            <figcaption>Peshawar, Pakistan</figcaption>
+          </figure>
+        </div>
 <p class="phd-note"><strong>Exploring PhD research opportunities for the 2027 intake.</strong> I am interested in research groups studying reliable, label-efficient AI, medical and agricultural computer vision, or trustworthy intelligence for connected systems. <a href="#phd-research">Read my proposed research directions ↗</a></p>
 <div class="academic-actionbar" aria-label="Academic profile actions"><a href="assets/Syed_Shayan_Ali_Shah_Academic_CV.pdf" download>Download CV (PDF) ↗</a><a href="#publications">Research publications ↗</a><a href="mailto:shayanalimscs@gmail.com?subject=Prospective%20PhD%20Research%20Inquiry">Discuss PhD supervision ↗</a></div>
 <div class="research-question research-interests" aria-labelledby="researchInterestsLabel">
@@ -155,172 +186,218 @@
   </ul>
 </div>
 <p>I welcome conversations with prospective PhD supervisors and collaborators whose research intersects with these methodological challenges. <a href="#contact">Explore research fit and contact details <span aria-hidden="true">↗</span></a></p>
-<div class="research-stats" aria-label="Featured research at a glance"><div><strong>07</strong><span>Featured research projects</span></div><div><strong>03</strong><span>Published papers featured</span></div><div><strong>04</strong><span>Public code repositories</span></div><div><strong>01</strong><span>MS Gold Medal</span></div></div>
+<div class="research-stats" aria-label="Featured research at a glance"><div><strong>02</strong><span>Published journal articles</span></div><div><strong>02</strong><span>Published conference papers</span></div><div><strong>04</strong><span>Journal manuscripts</span></div><div><strong>01</strong><span>MS Gold Medal</span></div></div>
 <div class="beyond-research"><span>BEYOND THE RESEARCH</span><p>I love anime, travelling, and discovering new food. A good story, a new place, or a memorable meal is always a welcome source of inspiration.</p></div></section>
 
+      <section id="education" class="profile-history" aria-labelledby="history-title">
+        <div class="career-panel">
+          <header class="career-header">
+            <p class="section-kicker">Timeline</p>
+            <h2 id="history-title">Education and appointments</h2>
+          </header>
+          <div class="career-track">
+            <div class="career-axis" aria-hidden="true"><span>Education</span><span>Professional experience</span></div>
+            <ol class="career-events" role="list" aria-label="Education and appointments in order of starting year">
+              <li class="career-event">
+                <p class="milestone-date"><span class="year-range" id="years-2009"><time datetime="2009">2009</time>–<time datetime="2011">2011</time></span><span class="career-category">Education</span><span class="milestone-stem" aria-hidden="true"></span></p>
+                <a class="milestone-body" href="https://admission.hed.gkp.pk/college.php?college_id=3" aria-describedby="years-2009">
+                  <img class="milestone-logo" src="assets/images/institutions/government-college-peshawar.png" width="200" height="200" alt="" loading="lazy">
+                  <div class="milestone-description">
+                    <h3>Higher Secondary Education</h3>
+                    <p class="milestone-school">Government College Peshawar</p>
+                  </div>
+                </a>
+              </li>
+              <li class="career-event">
+                <p class="milestone-date"><span class="year-range" id="years-2011"><time datetime="2011">2011</time>–<time datetime="2016">2016</time></span><span class="milestone-stem" aria-hidden="true"></span></p>
+                <a class="milestone-body" href="https://www.uop.edu.pk/" aria-describedby="years-2011">
+                  <img class="milestone-logo" src="assets/images/institutions/university-of-peshawar.png" width="315" height="310" alt="" loading="lazy">
+                  <div class="milestone-description">
+                    <h3>BS in Computer Science</h3>
+                    <p class="milestone-school">University of Peshawar</p>
+                  </div>
+                </a>
+              </li>
+              <li class="career-event">
+                <p class="milestone-date"><span class="year-range" id="years-2017"><time datetime="2017">2017</time>–<time datetime="2020">2020</time></span><span class="milestone-stem" aria-hidden="true"></span></p>
+                <a class="milestone-body" href="https://imsciences.edu.pk/" aria-describedby="years-2017">
+                  <img class="milestone-logo institution-wordmark" src="assets/images/institutions/imsciences.png" width="382" height="200" alt="" loading="lazy">
+                  <div class="milestone-description">
+                    <h3>MS in Computer Science</h3>
+                    <p class="milestone-school">IMSciences, Peshawar</p>
+                  </div>
+                </a>
+              </li>
+              <li class="career-event" id="experience">
+                <p class="milestone-date"><span class="year-range" id="years-2018"><time datetime="2018">2018</time>–Present</span><span class="career-category">Professional experience</span><span class="milestone-stem" aria-hidden="true"></span></p>
+                <a class="milestone-body" href="https://www.gcmspeshawar.org/" aria-describedby="years-2018">
+                  <img class="milestone-logo" src="assets/images/institutions/gcms-peshawar.png" width="282" height="320" alt="" loading="lazy">
+                  <div class="milestone-description">
+                    <h3 id="appointment-title">Lecturer in Computer Science</h3>
+                    <p class="milestone-school">Government College of Management Sciences, Peshawar</p>
+                  </div>
+                </a>
+                <details class="appointment-details">
+                  <summary>Teaching and service</summary>
+                  <p>I teach programming, databases and data mining. As a curriculum expert and master trainer, I also develop computing curricula and train faculty in admissions and management information systems.</p>
+                </details>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section id="news" aria-labelledby="highlights-title">
+        <h2 id="highlights-title">Recent Highlights</h2>
+        <div class="highlight-grid">
+          <article class="highlight-tile highlight-plantclr">
+            <p class="highlight-venue">Scientific Reports <span>·</span> <time datetime="2026">2026</time></p>
+            <h3><a href="#paper-plantclr" aria-label="PlantCLR publication entry">PlantCLR</a></h3>
+            <p class="highlight-summary">Contrastive pretraining transfers plant disease representations between PlantVillage images and field photographs of cassava leaves.</p>
+            <a class="highlight-publication" href="https://doi.org/10.1038/s41598-026-45684-x" target="_blank" rel="noopener" aria-label="Open publication for PlantCLR">Open publication</a>
+          </article>
+          <article class="highlight-tile highlight-pptm-iov">
+            <p class="highlight-venue">Scientific Reports <span>·</span> <time datetime="2026">2026</time></p>
+            <h3><a href="#paper-pptm-iov" aria-label="PPTM-IoV publication entry">PPTM-IoV</a></h3>
+            <p class="highlight-summary">Connected vehicles verify one another’s credentials and combine encrypted trust scores before sharing information.</p>
+            <a class="highlight-publication" href="https://doi.org/10.1038/s41598-026-59399-6" target="_blank" rel="noopener" aria-label="Open publication for PPTM-IoV">Open publication</a>
+          </article>
+          <article class="highlight-tile highlight-beyond-labels">
+            <p class="highlight-venue">IEEE SmartAgri &amp; SuSY <span>·</span> <time datetime="2025">2025</time></p>
+            <h3><a href="#paper-beyond-labels" aria-label="Beyond Labels publication entry">Beyond Labels</a></h3>
+            <p class="highlight-summary">A classifier trained with unlabeled leaf images and then fine-tuned for disease recognition reached 97.67% accuracy.</p>
+            <a class="highlight-publication" href="https://doi.org/10.1109/SmartAgriSuSY68475.2025.11466957" target="_blank" rel="noopener" aria-label="Open publication for Beyond Labels">Open publication</a>
+          </article>
+        </div>
+      </section>
+      <section id="publications" aria-labelledby="publicationsTitle">
+        <div class="bibliography-panel">
+          <header class="bibliography-header">
+            <h2 id="publicationsTitle">Publications</h2>
+            <nav class="bibliography-nav" aria-label="Publication categories"><a href="#journals">Journals</a><a href="#publications-review">Manuscripts</a><a href="#conferences">Conferences</a></nav>
+          </header>
+          <div class="bibliography-group" id="journals" role="region" aria-labelledby="journals-title">
+            <h3 id="journals-title">Journals (2)</h3>
+            <ol class="citation-list" id="publications-published" role="list" aria-label="Published journal articles">
+              <li class="citation-entry" id="paper-pptm-iov">
+                <h4>PPTM-IoV: a privacy-preserving trust management framework for the Internet of Vehicles (IoV)</h4>
+                <p class="citation-authors">Abdul Malik, Saeed Mian Qaisar, <strong>Syed Shayan Ali Shah</strong>, Mueen Uddin, Amina Salhi</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">Scientific Reports · 2026</p>
+                  <div class="citation-resources"><a href="https://doi.org/10.1038/s41598-026-59399-6" target="_blank" rel="noopener" aria-label="Published paper for PPTM-IoV">Paper</a> <a href="https://github.com/qariabdulmalikkhan/PPTM-IoV" target="_blank" rel="noopener" aria-label="Code for PPTM-IoV">Code</a></div>
+                </div>
+              </li>
+              <li class="citation-entry" id="paper-plantclr">
+                <h4>PlantCLR: contrastive self-supervised pretraining for generalizable plant disease detection</h4>
+                <p class="citation-authors"><strong>Syed Shayan Ali Shah</strong>, Faisal Saeed, Muhammad Umair Raza, Abdul Rehman, Muhammad Shaheryar, Il-Min Kim, Sangseok Yun, Jae-Mo Kang</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">Scientific Reports · Volume 16, article 10550 · 2026</p>
+                  <div class="citation-resources"><a href="https://doi.org/10.1038/s41598-026-45684-x" target="_blank" rel="noopener" aria-label="Published paper for PlantCLR">Paper</a> <a href="https://github.com/itsCodeBakery/PlantPathology" target="_blank" rel="noopener" aria-label="Code for PlantCLR">Code</a></div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="bibliography-group" role="region" aria-labelledby="publications-review">
+            <h3 id="publications-review">Journal manuscripts (4)</h3>
+            <p class="manuscript-note">For these manuscripts, Paper opens the research summary.</p>
+            <ol class="citation-list" role="list" aria-labelledby="publications-review">
+              <li class="citation-entry" id="paper-xdr-net">
+                <h4>XDR-Net: A Hybrid Convolutional Network with a Single-Block Attention Bridge and Balanced Optimization for Diabetic Retinopathy Detection</h4>
+                <p class="citation-authors"><strong>Syed Shayan Ali Shah</strong>, Faisal Saeed, Muhammad Umair Raza, Junbeom Lee, Il-Min Kim, Jeehyun Kim, Sangseok Yun, Jae-Mo Kang</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">Journal manuscript <span class="citation-status">Minor revision</span></p>
+                  <div class="citation-resources"><a href="projects/xdr-net.html" aria-label="Paper overview for XDR-Net">Paper</a> <a href="https://github.com/itsCodeBakery/XDR-NET" target="_blank" rel="noopener" aria-label="Code for XDR-Net">Code</a></div>
+                </div>
+              </li>
+              <li class="citation-entry" id="paper-exvit-dr">
+                <h4>A Convolutional–Transformer Integrated Framework for Diabetic Retinopathy Screening from Fundus Images</h4>
+                <p class="citation-authors"><strong>Syed Shayan Ali Shah</strong>, Afsheen Khalid, Bilal Jan, Dilawar Khan, Moustafa M. Nasralla, Ahmed Sedik, Haleem Farman</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">ExViT-DR · Scientific Reports <span class="citation-status">Minor revision</span></p>
+                  <div class="citation-resources"><a href="projects/exvit-dr.html" aria-label="Paper overview for ExViT-DR">Paper</a> <a href="https://doi.org/10.5281/zenodo.20836223" target="_blank" rel="noopener" aria-label="Code for ExViT-DR">Code</a></div>
+                </div>
+              </li>
+              <li class="citation-entry" id="paper-casr-net">
+                <h4 id="publications-submitted">CASR-Net: Confidence-Aware Teacher-Guided Scribble Refinement for Pulmonary Infection Lesion Segmentation in Chest CT</h4>
+                <p class="citation-authors"><strong>Syed Shayan Ali Shah</strong>, Awais Adnan</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">Chest CT lesion segmentation <span class="citation-status">In preparation</span></p>
+                  <div class="citation-resources"><a href="projects/casr-net.html" aria-label="Paper overview for CASR-Net">Paper</a> <a href="https://github.com/itsCodeBakery/scribble-uncertainty-lung-segmentation" target="_blank" rel="noopener" aria-label="Code for CASR-Net">Code</a> <span class="work-icon" role="img" aria-label="Work in progress" title="Work in progress">🚧</span></div>
+                </div>
+              </li>
+              <li class="citation-entry" id="paper-evict">
+                <h4>EviCT: Evidence-Calibrated Interactive CT</h4>
+                <p class="citation-authors">Project team · <strong>Syed Shayan Ali Shah</strong>, Rasha Alahmad, Faisal Saeed</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">Vision–language reporting for chest CT <span class="citation-status">In preparation</span></p>
+                  <div class="citation-resources"><a href="projects/evict.html" aria-label="Paper overview for EviCT">Paper</a> <a href="https://github.com/itsCodeBakery/EviCT" target="_blank" rel="noopener" aria-label="Code for EviCT">Code</a> <span class="work-icon" role="img" aria-label="Work in progress" title="Work in progress">🚧</span></div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="bibliography-group" id="conferences" role="region" aria-labelledby="conferences-title">
+            <h3 id="conferences-title">Conferences (2)</h3>
+            <ol class="citation-list" role="list" aria-labelledby="conferences-title">
+              <li class="citation-entry" id="paper-secure-wsn">
+                <h4>Secure and Privacy-Preserving Intrusion Detection in Wireless Sensor Networks via Perturbation Adversarial Training</h4>
+                <p class="citation-authors">Faisal Saeed, Dabin Park, <strong>Syed Shayan Ali Shah</strong>, Junbeom Lee, Abdul Rehman, Jae-Mo Kang, Il-Min Kim, Sangseok Yun, Sunghwan Moon</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">41st ACM/SIGAPP Symposium on Applied Computing (SAC) · 2026 · pp. 2081–2087</p>
+                  <div class="citation-resources"><a href="https://doi.org/10.1145/3748522.3779960" target="_blank" rel="noopener" aria-label="Published paper for wireless sensor network intrusion detection">Paper</a></div>
+                </div>
+              </li>
+              <li class="citation-entry" id="paper-beyond-labels">
+                <h4>Beyond Labels: Contrastive Representation Learning for Scalable Image-Based Plant Disease Diagnosis</h4>
+                <p class="citation-authors"><strong>Syed Shayan Ali Shah</strong>, Hafeez Anwar, Mansour Ali Saif Alnuaimi, Majed Mansoor Alabd Alshehhi, Mohamed Isa, Obaid Juma Selayem Al Harthi, Farman Ullah</p>
+                <div class="citation-footer">
+                  <p class="citation-venue">IEEE International Congress on Smart Agriculture and Sustainable Systems (SmartAgri &amp; SuSY) · 2025 · pp. 1–6</p>
+                  <div class="citation-resources"><a href="https://doi.org/10.1109/SmartAgriSuSY68475.2025.11466957" target="_blank" rel="noopener" aria-label="Published paper for Beyond Labels">Paper</a></div>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
       <section id="phd-research" class="phd-section" aria-labelledby="phdResearchTitle">
-        <div class="section-kicker">02 / RESEARCH DIRECTION</div>
-        <span class="phd-kicker">Exploring doctoral research · 2027 intake</span>
-        <h2 id="phdResearchTitle">Research direction &amp; potential PhD fit</h2>
-        <p class="phd-intro">I want to develop learning systems that remain useful when labels are scarce, the data change, and the cost of an unreliable prediction matters. My research connects representation learning, uncertainty, interpretability, and robust evaluation across two complementary directions.</p>
+        <h2 id="phdResearchTitle">PhD research directions</h2>
         <div class="phd-focus-grid">
           <article class="phd-focus-card">
-            <span class="phd-track">01 / COMPUTER VISION &amp; MEDICAL AI</span>
-            <h3>Learning effectively from limited supervision</h3>
-            <p>I am interested in self-supervised pretraining, weakly supervised segmentation, confidence-aware learning, and domain generalization. In PhD research, I would like to examine how reliable visual models can be built with fewer annotations and evaluated beyond a single curated dataset.</p>
-            <p class="phd-evidence"><strong>Relevant work:</strong> <a href="projects/plantclr.html">PlantCLR</a> · <a href="projects/casrnet.html">CASR-Net</a> · <a href="projects/evict.html">EviCT</a></p>
+            <h3>Learning from limited annotations</h3>
+            <p>How much expert annotation does a model need to segment lesions reliably, and can it flag uncertain boundaries on scans from a new hospital?</p>
+            <ul class="research-project-links" aria-label="Related work on visual learning">
+              <li><a href="projects/plantclr.html">PlantCLR</a></li>
+              <li><a href="projects/casr-net.html">CASR-Net</a></li>
+              <li><a href="projects/evict.html">EviCT</a></li>
+            </ul>
           </article>
           <article class="phd-focus-card">
-            <span class="phd-track">02 / TRUSTWORTHY INTELLIGENT NETWORKS</span>
-            <h3>Reliable learning for connected systems</h3>
-            <p>My collaborative work in privacy-aware intrusion detection and the Internet of Vehicles motivates my interest in dependable AI for distributed and wireless systems. I hope to investigate robustness, uncertainty, privacy, and resource-aware learning in collaboration with groups working on next-generation intelligent networks.</p>
-            <p class="phd-evidence"><strong>Relevant work:</strong> <a href="projects/secure-wsn.html">ACM SAC 2026: network intrusion detection</a> · accepted research on privacy-preserving trust management for IoV</p>
+            <h3>Trustworthy wireless networks</h3>
+            <p>How can vehicles and sensors detect unreliable messages while keeping identities private and limiting the work each device must do?</p>
+            <ul class="research-project-links" aria-label="Related work on wireless networks">
+              <li><a href="projects/secure-wsn.html">Wireless sensor intrusion detection</a></li>
+              <li><a href="#paper-pptm-iov">PPTM-IoV</a></li>
+            </ul>
           </article>
         </div>
-        <div class="phd-next">
-          <div>
-            <h3>What I hope to investigate next</h3>
-            <p>How can representation learning reduce expert-label requirements? How should uncertain predictions be calibrated and communicated? And how can robust AI methods be adapted to the constraints of real-world healthcare, agricultural, and connected systems? I am keen to develop these questions with a supervisor's research agenda rather than prescribe a fixed project.</p>
-          </div>
-          <div class="phd-actions">
-            <a href="assets/Syed_Shayan_Ali_Shah_Academic_CV.pdf" download>Download academic CV ↗</a>
-            <a href="#publications">See published research ↗</a>
-            <a href="#contact">Discuss research fit ↗</a>
-          </div>
-        </div>
       </section>
-      <section id="news"><div class="section-kicker">03 / PUBLICATION MILESTONES</div><h2>News</h2><ul class="news">
-<li><time datetime="2026-03-31">31 March 2026</time><span><span class="news-label">JOURNAL PAPER PUBLISHED</span><a href="projects/plantclr.html"><strong>PlantCLR</strong></a> was published in <em>Scientific Reports</em>, Volume 16, Article 10550.</span></li>
-<li><time datetime="2026-03-23">23 March 2026</time><span><span class="news-label">CONFERENCE PAPER PUBLISHED</span><a href="projects/secure-wsn.html"><strong>Secure and Privacy-Preserving Intrusion Detection</strong></a> appeared in the proceedings of <em>ACM SAC 2026</em>, pp. 2081–2087.</span></li>
-<li><time datetime="2025-12-05">5 December 2025</time><span><span class="news-label">CONFERENCE PAPER PUBLISHED</span><a href="projects/beyond-labels.html"><strong>Beyond Labels</strong></a> appeared in the proceedings of <em>IEEE SmartAgri &amp; SuSY 2025</em>.</span></li>
-</ul></section>
-      <section id="education"><div class="section-kicker">04 / FOUNDATIONS</div><h2>Education</h2><div class="timeline"><article class="timeline-item"><div class="timeline-date">MS Computer Science</div><div><h3>Institute of Management Sciences, Peshawar</h3><p class="org"><span class="honor">Gold Medal · First position</span><br>1st in a cohort of 60 · CGPA 3.90/4.00</p><p>Specialization in Artificial Intelligence, with graduate research in explainable deep learning for diabetic retinopathy.</p></div></article><article class="timeline-item"><div class="timeline-date">BS Computer Science</div><div><h3>University of Peshawar</h3><p class="org"><span class="cohort-rank">Third position</span><br>3rd in a cohort of 120 · CGPA 3.60/4.00</p><p>Foundation in algorithms, databases, programming, software systems, and applied computing.</p></div></article></div></section>
-      <section id="publications" aria-labelledby="publicationsTitle">
-        <div class="section-kicker">05 / SELECTED WORK</div>
-        <div class="pub-collection-header"><h2 id="publicationsTitle">Selected Publications<span class="pub-heading-dot">.</span></h2><p class="small-note">Explore the research, from the published paper to the work in progress.</p></div>
-        <div class="pub-filters" role="group" aria-label="Filter publications" hidden>
-          <button type="button" class="pub-filter" data-publication-filter="all" aria-pressed="true" aria-controls="publicationList">All work <span>07</span></button>
-          <button type="button" class="pub-filter" data-publication-filter="published" aria-pressed="false" aria-controls="publicationList">Published <span>03</span></button>
-          <button type="button" class="pub-filter" data-publication-filter="review" aria-pressed="false" aria-controls="publicationList">Under review <span>02</span></button>
-          <button type="button" class="pub-filter" data-publication-filter="submitted" aria-pressed="false" aria-controls="publicationList">Submitted <span>02</span></button>
-        </div>
-        <p class="pub-sr-only" id="publicationAnnouncement" role="status" aria-live="polite" aria-atomic="true"></p>
-        <div id="publicationList" class="pub-collection">
-          <div class="publication-group" data-publication-group="published" role="region" aria-labelledby="publications-published">
-            <div class="pub-group-heading"><div class="pub-group-title"><h3 id="publications-published">Published Research</h3><span class="pub-group-count">03</span></div><p>Peer-reviewed journal and conference papers.</p></div>
-            <div class="pub-list">
-              <article class="publication pub-row" data-status="published" aria-labelledby="paper-plantclr">
-                <span class="pub-row-number" aria-hidden="true">01</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-published">Published</span><span>Journal article</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-plantclr"><a href="projects/plantclr.html">PlantCLR: Contrastive Self-Supervised Pretraining for Generalizable Plant Disease Detection</a></h4>
-                  <p class="authors"><span class="me">Syed Shayan Ali Shah</span>, Faisal Saeed, Muhammad Umair Raza, Abdul Rehman, Muhammad Shaheryar, Il-Min Kim, Sangseok Yun, Jae-Mo Kang</p>
-                  <p class="venue">Scientific Reports, 16, Article 10550</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/plantclr.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://www.nature.com/articles/s41598-026-45684-x" target="_blank" rel="noopener">Article ↗</a><a href="https://github.com/itsCodeBakery/PlantPathology/tree/main" target="_blank" rel="noopener">Code ↗</a></p>
-                </div>
-              </article>
-              <article class="publication pub-row" data-status="published" aria-labelledby="paper-secure-wsn">
-                <span class="pub-row-number" aria-hidden="true">02</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-published">Published</span><span>Conference paper</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-secure-wsn"><a href="projects/secure-wsn.html">Secure and Privacy-Preserving Intrusion Detection in Wireless Sensor Networks via Perturbation Adversarial Training</a></h4>
-                  <p class="authors">Faisal Saeed, Dabin Park, <span class="me">Syed Shayan Ali Shah</span>, Junbeom Lee, Abdul Rehman, Jae-Mo Kang, Il-Min Kim, Sangseok Yun, Sunghwan Moon</p>
-                  <p class="venue">ACM SAC 2026, pp. 2081–2087</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/secure-wsn.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://dl.acm.org/doi/10.1145/3748522.3779960" target="_blank" rel="noopener">ACM Digital Library ↗</a></p>
-                </div>
-              </article>
-              <article class="publication pub-row" data-status="published" aria-labelledby="paper-beyond-labels">
-                <span class="pub-row-number" aria-hidden="true">03</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-published">Published</span><span>Conference paper</span><time datetime="2025">2025</time></p>
-                  <h4 id="paper-beyond-labels"><a href="projects/beyond-labels.html">Beyond Labels: Contrastive Representation Learning for Scalable Image-Based Plant Disease Diagnosis</a></h4>
-                  <p class="authors"><span class="me">Syed Shayan Ali Shah</span>, Hafeez Anwar, Mansour Ali Saif Alnuaimi, Majed Mansoor Alabd Alshehhi, Mohamed Isa, Obaid Juma Selayem Al Harthi, Farman Ullah</p>
-                  <p class="venue">IEEE SmartAgri &amp; SuSY</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/beyond-labels.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://ieeexplore.ieee.org/document/11466957/" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="publication-group" data-publication-group="review" role="region" aria-labelledby="publications-review">
-            <div class="pub-group-heading"><div class="pub-group-title"><h3 id="publications-review">Under Review</h3><span class="pub-group-count">02</span></div><p>Manuscripts in peer review and revision.</p></div>
-            <div class="pub-list">
-              <article class="publication pub-row" data-status="review" aria-labelledby="paper-exvit-dr">
-                <span class="pub-row-number" aria-hidden="true">04</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-review">Minor revision</span><span>Journal manuscript</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-exvit-dr"><a href="projects/exvit-dr.html">ExViT-DR: Explainable EfficientNet–Transformer Learning for Diabetic Retinopathy Grading</a></h4>
-                  <p class="authors"><span class="me">Syed Shayan Ali Shah</span>, Afsheen Khalid, Haleem Farman, Bilal Jan, Dilawar Khan, Moustafa M. Nasralla, Ahmed Sedik</p>
-                  <p class="venue">Scientific Reports</p>
-                  <p class="small-note pub-row-results">Accuracy 98.54% · Balanced accuracy 97.53% · Macro F1 97.30% · Macro AUC 97.88%</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/exvit-dr.html">Explore project <span aria-hidden="true">↗</span></a></p>
-                </div>
-              </article>
-              <article class="publication pub-row" data-status="review" aria-labelledby="paper-xdr-net">
-                <span class="pub-row-number" aria-hidden="true">05</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-review">Under review</span><span>Journal manuscript</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-xdr-net"><a href="projects/xdr-net.html">XDR-Net: A Hybrid Convolutional Network with a Single-Block Attention Bridge and Balanced Optimization for Diabetic Retinopathy Detection</a></h4>
-                  <p class="authors"><span class="me">Syed Shayan Ali Shah</span>, Jae-Mo Kang, Faisal Saeed, Muhammad Umair Raza, Junbeom Lee, Il-Min Kim, Sangseok Yun, Jeehyun Kim</p>
-                  <p class="venue">Scientific Reports</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/xdr-net.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://github.com/itsCodeBakery/XDR-NET" target="_blank" rel="noopener">Code ↗</a></p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="publication-group" data-publication-group="submitted" role="region" aria-labelledby="publications-submitted">
-            <div class="pub-group-heading"><div class="pub-group-title"><h3 id="publications-submitted">Submitted</h3><span class="pub-group-count">02</span></div><p>Manuscripts submitted for journal consideration.</p></div>
-            <div class="pub-list">
-              <article class="publication pub-row" data-status="submitted" aria-labelledby="paper-casr-net">
-                <span class="pub-row-number" aria-hidden="true">06</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-submitted">Submitted</span><span>Research manuscript</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-casr-net"><a href="projects/casr-net.html">CASR-Net: Confidence-Aware Teacher-Guided Scribble Refinement for Pulmonary Infection Segmentation in Chest CT</a></h4>
-                  <p class="authors"><strong class="me">Syed Shayan Ali Shah</strong>, Rasha Alahmad, Faisal Saeed</p>
-                  <p class="venue">Teacher-guided pulmonary infection segmentation</p>
-                  <p class="pub-submission"><strong>Submitted to:</strong> IEEE <em>Transactions on Medical Imaging</em> (TMI)</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/casr-net.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://github.com/itsCodeBakery/scribble-uncertainty-lung-segmentation" target="_blank" rel="noopener">Code ↗</a></p>
-                </div>
-              </article>
-              <article class="publication pub-row" data-status="submitted" aria-labelledby="paper-evict">
-                <span class="pub-row-number" aria-hidden="true">07</span>
-                <div class="pub-row-body">
-                  <p class="pub-row-meta"><span class="pub-status pub-status-submitted">Submitted</span><span>Research manuscript</span><time datetime="2026">2026</time></p>
-                  <h4 id="paper-evict"><a href="projects/evict.html">EViCT — Evidence-Grounded Reporting</a></h4>
-                  <p class="authors"><strong class="me">Syed Shayan Ali Shah</strong>, Rasha Alahmad, Faisal Saeed</p>
-                  <p class="venue">Vision–language learning and medical image analysis</p>
-                  <p class="pub-submission"><strong>Submitted to:</strong> IEEE <em>Transactions on Biomedical Engineering</em> (TBME)</p>
-                  <p class="pub-links"><a class="project-link pub-explore" href="projects/evict.html">Explore project <span aria-hidden="true">↗</span></a><a href="https://github.com/itsCodeBakery/EviCT" target="_blank" rel="noopener">Code ↗</a></p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="experience"><div class="section-kicker">06 / TEACHING & PRACTICE</div><h2>Professional Experience</h2><div class="timeline"><article class="timeline-item"><div class="timeline-date">2018–Present</div><div><h3>Lecturer in Computer Science · BPS-17</h3><p class="org">Government College of Management Sciences, Peshawar · Higher Education Department, KP</p><p>Teach programming, databases, operating systems, management information systems, and data mining. I also support institutional digital systems, curriculum development, and faculty training.</p></div></article><article class="timeline-item"><div class="timeline-date">Curriculum &amp; Training</div><div><h3>Curriculum Expert &amp; Master Trainer</h3><p class="org">KPBTE · NAVTTC · Higher Education Department, KP</p><p>Developed and revised outcome-oriented computing curricula and trained academic staff in admissions and management information systems.</p></div></article></div></section>
-      
-
       <section id="contact" class="contact-section" aria-labelledby="contactTitle">
-        <div class="section-kicker">07 / RESEARCH CONVERSATION</div>
-        <div class="connect-panel">
-          <div>
-            <p class="connect-kicker">Prospective PhD supervision &amp; research collaboration</p>
-            <h2 id="contactTitle">Let's explore a research fit.</h2>
-            <p>I am exploring PhD opportunities for the 2027 intake. If your group works on data-efficient visual learning, trustworthy AI, medical imaging, or reliable intelligent networks, I would welcome a brief conversation about research alignment and possible supervision. My publications, code, and academic CV are available here for review.</p>
-          </div>
-          <div class="connect-actions">
-            <a href="mailto:shayanalimscs@gmail.com?subject=Prospective%20PhD%20Research%20Discussion">Email about PhD research ↗</a>
-            <a href="assets/Syed_Shayan_Ali_Shah_Academic_CV.pdf" download>Download CV (PDF) ↗</a>
-            <a href="https://scholar.google.com/citations?user=QaPiey0AAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
-          </div>
-        </div>
+        <h2 id="contactTitle">Contact</h2>
+        <a class="contact-email" href="mailto:shayanalimscs@gmail.com?subject=Prospective%20PhD%20Research%20Discussion"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>shayanalimscs@gmail.com</a>
       </section>
-      <footer><span>© <span id="year"></span> Syed Shayan Ali Shah.</span><a href="#top" class="back-top">Back to the beginning <span aria-hidden="true">↑</span></a></footer>
     </main>
+    <footer class="portfolio-footer">
+      <nav class="footer-profiles" aria-label="Academic and professional profiles">
+        <a class="footer-profile" href="https://scholar.google.com/citations?hl=en&amp;user=QaPiey0AAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4l9.5 5L12 14 2.5 9Zm3 2.3V16c3.8 3.1 9.2 3.1 13 0v-4.7M21.5 9v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="footer-profile" href="https://www.linkedin.com/in/itsshayanprofile/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 8.2H3.1V19h3.3V8.2ZM4.75 3A1.9 1.9 0 1 0 4.75 6.8 1.9 1.9 0 0 0 4.75 3ZM21 12.8c0-3.25-1.73-4.76-4.04-4.76-1.86 0-2.7 1.03-3.17 1.75V8.2h-3.3V19h3.3v-5.35c0-1.41.27-2.79 2.03-2.79 1.73 0 1.75 1.62 1.75 2.88V19H21v-6.2Z" fill="currentColor"/></svg></a>
+        <a class="footer-profile" href="https://orcid.org/0009-0007-5335-5285" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-size="9" font-family="Arial,sans-serif" font-weight="700" fill="#17201f">iD</text></svg></a>
+        <a class="footer-profile" href="https://github.com/itsCodeBakery" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.82c-2.68.58-3.24-1.14-3.24-1.14-.44-1.12-1.07-1.42-1.07-1.42-.88-.6.07-.59.07-.59.97.07 1.48 1 1.48 1 .86 1.48 2.26 1.05 2.81.8.09-.63.34-1.05.62-1.29-2.14-.24-4.39-1.07-4.39-4.7 0-1.04.37-1.89.99-2.56-.1-.24-.43-1.21.09-2.52 0 0 .81-.26 2.61.98A9.1 9.1 0 0 1 12 6.96c.81 0 1.62.11 2.38.32 1.8-1.24 2.61-.98 2.61-.98.52 1.31.19 2.28.09 2.52.62.67.99 1.52.99 2.56 0 3.64-2.26 4.45-4.4 4.69.35.3.65.88.65 1.78v2.69c0 .26.18.56.66.46A9.5 9.5 0 0 0 12 2.5Z" fill="currentColor"/></svg></a>
+      </nav>
+      <p>© <span id="year">2026</span> Syed Shayan Ali Shah. All rights reserved.</p>
+    </footer>
   </div>
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/publication-list.js" defer></script>
+  <script src="assets/js/main.js?v=20261130" defer></script>
   <script src="assets/js/avatar-renderer.js" defer></script>
   <script src="assets/js/avatar.js" defer></script>
   <script src="assets/js/landing.js" defer></script>
+  <script src="assets/js/academic-counts.js" defer></script>
 </body>
 </html>
